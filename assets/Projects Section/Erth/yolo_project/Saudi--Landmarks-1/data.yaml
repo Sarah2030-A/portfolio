@@ -1,0 +1,5 @@
+train: D:\Saudi--Landmarks-1\train\images
+val: D:\Saudi--Landmarks-1\valid\images
+nc: 1
+names:
+- landmark
